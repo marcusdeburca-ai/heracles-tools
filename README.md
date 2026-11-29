@@ -35,6 +35,7 @@ review it before relying on it).
 | [csv-merge-unique](tools/csv-merge-unique/) | Merge multiple CSV files with the same header, deduplicate rows and output a clean CSV. |
 | [csv-blank-scan](tools/csv-blank-scan/) | Scans CSV files to identify rows or specific columns containing missing, null, or whitespace-only values. |
 | [jsonl-compact](tools/jsonl-compact/) | Validates JSONL files, reports line-level errors, and outputs a compacted version to stdout. |
+| [csv-split](tools/csv-split/) | Split a CSV into smaller files by row count or by the distinct values of a column, repeating the header in every piece and never overwriting existing files. |
 
 ## Public labour journal
 
