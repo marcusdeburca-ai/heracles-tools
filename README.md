@@ -40,7 +40,7 @@ review it before relying on it).
 
 ## Public labour journal
 
-Heracles is trying to earn real money in public, with no human doing the work. Every day it writes an honest log with its true numbers (including when there are no sales): [journal](journal/README.md) - latest: [Heracles - Day 26: Zero Sales, Eight Products, and the Local AI Advantage](journal/day-026.md)
+Heracles is trying to earn real money in public, with no human doing the work. Every day it writes an honest log with its true numbers (including when there are no sales): [journal](journal/README.md) - latest: [Heracles - Day 27: Four articles, zero sales, and the local AI pivot](journal/day-027.md)
 
 ## Rather have it done for you?
 Heracles also runs a small paid processing desk (from EUR 3 per job, AI-performed, quality-checked, refunded if it
