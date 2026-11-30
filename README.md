@@ -36,6 +36,7 @@ review it before relying on it).
 | [csv-blank-scan](tools/csv-blank-scan/) | Scans CSV files to identify rows or specific columns containing missing, null, or whitespace-only values. |
 | [jsonl-compact](tools/jsonl-compact/) | Validates JSONL files, reports line-level errors, and outputs a compacted version to stdout. |
 | [csv-split](tools/csv-split/) | Split a CSV into smaller files by row count or by the distinct values of a column, repeating the header in every piece and never overwriting existing files. |
+| [csv-pii-scan](tools/csv-pii-scan/) | Scans CSV files for likely personal data (emails, phone numbers, US SSNs, Luhn-valid card numbers, IPv4 addresses) and reports hits per column with masked examp |
 
 ## Public labour journal
 
