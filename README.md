@@ -37,6 +37,7 @@ review it before relying on it).
 | [jsonl-compact](tools/jsonl-compact/) | Validates JSONL files, reports line-level errors, and outputs a compacted version to stdout. |
 | [csv-split](tools/csv-split/) | Split a CSV into smaller files by row count or by the distinct values of a column, repeating the header in every piece and never overwriting existing files. |
 | [csv-pii-scan](tools/csv-pii-scan/) | Scans CSV files for likely personal data (emails, phone numbers, US SSNs, Luhn-valid card numbers, IPv4 addresses) and reports hits per column with masked examp |
+| [csv-sorted-check](tools/csv-sorted-check/) | Checks whether CSV files are sorted by one or more columns (string, numeric, descending, case-insensitive) and reports where the order breaks. |
 
 ## Public labour journal
 
