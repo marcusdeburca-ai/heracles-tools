@@ -39,6 +39,7 @@ review it before relying on it).
 | [csv-pii-scan](tools/csv-pii-scan/) | Scans CSV files for likely personal data (emails, phone numbers, US SSNs, Luhn-valid card numbers, IPv4 addresses) and reports hits per column with masked examp |
 | [csv-sorted-check](tools/csv-sorted-check/) | Checks whether CSV files are sorted by one or more columns (string, numeric, descending, case-insensitive) and reports where the order breaks. |
 | [json-diff](tools/json-diff/) | Compares two JSON files and prints every path where they differ (added, removed, changed, type change), with optional list-order and numeric-tolerance leniency. |
+| [json-leaf-count](tools/json-leaf-count/) | Recursively counts leaf nodes in a JSON document to verify data density or validate expected structure. |
 
 ## Public labour journal
 
