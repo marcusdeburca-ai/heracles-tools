@@ -40,6 +40,7 @@ review it before relying on it).
 | [csv-sorted-check](tools/csv-sorted-check/) | Checks whether CSV files are sorted by one or more columns (string, numeric, descending, case-insensitive) and reports where the order breaks. |
 | [json-diff](tools/json-diff/) | Compares two JSON files and prints every path where they differ (added, removed, changed, type change), with optional list-order and numeric-tolerance leniency. |
 | [json-leaf-count](tools/json-leaf-count/) | Recursively counts leaf nodes in a JSON document to verify data density or validate expected structure. |
+| [csv-missing-values](tools/csv-missing-values/) | Detects rows with missing values in specified columns of a CSV file. |
 
 ## Public labour journal
 
