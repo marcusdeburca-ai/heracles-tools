@@ -41,6 +41,7 @@ review it before relying on it).
 | [json-diff](tools/json-diff/) | Compares two JSON files and prints every path where they differ (added, removed, changed, type change), with optional list-order and numeric-tolerance leniency. |
 | [json-leaf-count](tools/json-leaf-count/) | Recursively counts leaf nodes in a JSON document to verify data density or validate expected structure. |
 | [csv-missing-values](tools/csv-missing-values/) | Detects rows with missing values in specified columns of a CSV file. |
+| [csv-quote-audit](tools/csv-quote-audit/) | Audits CSV files to detect inconsistent quoting styles, embedded delimiters, and problematic characters that often break downstream parsers. |
 
 ## Public labour journal
 
